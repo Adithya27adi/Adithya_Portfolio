@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Mail, MapPin, Phone, ArrowDown } from "lucide-react";
+import { Mail, MapPin, Phone, ArrowDown, Linkedin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const Header = () => {
@@ -38,8 +38,8 @@ const Header = () => {
               transition={{ delay: 0.3 }}
               className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-4"
             >
-              <span className="block text-foreground">Gayana</span>
-              <span className="gold-text">Poojary</span>
+              <span className="block text-foreground">Adithya</span>
+              <span className="gold-text">Kundar</span>
             </motion.h1>
 
             <motion.p
@@ -48,10 +48,7 @@ const Header = () => {
               transition={{ delay: 0.45 }}
               className="text-xl md:text-2xl text-muted-foreground font-light mb-8 max-w-lg"
             >
-              Finance Professional focused on{" "}
-              <span className="text-foreground font-medium">accuracy</span>,{" "}
-              <span className="text-foreground font-medium">compliance</span>, and{" "}
-              <span className="text-foreground font-medium">insight</span>.
+              <span className="text-foreground font-medium">Backend Software Developer</span> focused on building and maintaining <span className="text-foreground font-medium">production grade Django systems</span>.
             </motion.p>
 
             {/* IMAGE ON MOBILE (AFTER NAME & TAGLINE) */}
@@ -67,15 +64,15 @@ const Header = () => {
             >
               <div className="flex items-center gap-2">
                 <MapPin className="h-4 w-4 text-primary" />
-                Bengaluru, India
+                Bengaluru, 560070
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="h-4 w-4 text-primary" />
-                +91 8147499741
+                +91 9886289293
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="h-4 w-4 text-primary" />
-                gayanabpoojary@gmail.com
+                adithyakundar30@gmail.com
               </div>
             </motion.div>
 
@@ -86,14 +83,28 @@ const Header = () => {
               className="flex flex-wrap gap-4"
             >
               <a
-                href={`${import.meta.env.BASE_URL}Resume/Gayana_Poojary_Resume.pdf`}
-                download
+                href={`${import.meta.env.BASE_URL}Resume/Adithya_Kundar_Backend_Developer.pdf`}
+                download="Adithya_Kundar_Backend_Developer.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <button className="premium-button bg-primary text-primary-foreground rounded-full px-8 py-3">
                   Download Resume
                 </button>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/adithya-kundar-412200242/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Button
+                  variant="outline"
+                  size="lg"
+                  className="premium-button border-border/50 hover:border-primary/50 hover:bg-primary/5 rounded-full px-6"
+                >
+                  <Linkedin className="h-5 w-5 text-primary" />
+                </Button>
               </a>
 
               <Button
@@ -178,8 +189,8 @@ const ProfileImage = () => {
           "
         >
           <img
-            src={`${import.meta.env.BASE_URL}G.jpg`}
-            alt="Gayana Poojary"
+            src={`${import.meta.env.BASE_URL}G.jpeg`}
+            alt="Adithya Kundar"
             className="
               w-full h-full
               object-cover

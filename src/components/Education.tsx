@@ -19,7 +19,7 @@ const Education = () => {
         >
           <div className="text-center mb-12">
             <h2 className="section-heading">Education</h2>
-            <p className="section-subheading">Academic foundation in finance and business</p>
+            <p className="section-subheading">Academic background and certifications</p>
           </div>
 
           <motion.div
@@ -40,10 +40,10 @@ const Education = () => {
               {/* Content */}
               <div className="flex-1">
                 <h3 className="text-2xl font-bold text-foreground mb-2">
-                  Master of Business Administration
+                  Master of Computer Application
                 </h3>
                 <p className="text-xl text-primary font-medium mb-3">
-                  Finance Specialization
+                  CGPA: 7.47
                 </p>
                 <p className="text-muted-foreground mb-4">
                   Mangalore Institute of Technology and Engineering
@@ -52,10 +52,6 @@ const Education = () => {
                 {/* Meta badges */}
                 <div className="flex flex-wrap gap-3">
                   <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-secondary/50 border border-border/50">
-                    <Award className="h-4 w-4 text-primary" />
-                    <span className="text-sm font-semibold text-foreground">CGPA: 7.48</span>
-                  </div>
-                  <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-secondary/50 border border-border/50">
                     <Calendar className="h-4 w-4 text-primary" />
                     <span className="text-sm text-muted-foreground">Feb 2024 – Nov 2025</span>
                   </div>
@@ -63,7 +59,6 @@ const Education = () => {
               </div>
             </div>
           </motion.div>
-        </motion.div>
           
           {/* Spacer between education cards */}
           <div className="h-8 md:h-12"></div>
@@ -86,30 +81,43 @@ const Education = () => {
               {/* Content */}
               <div className="flex-1">
                 <h3 className="text-2xl font-bold text-foreground mb-2">
-                  Bachelor Of Commerce
+                  Bachelor of Computer Application
                 </h3>
                 <p className="text-xl text-primary font-medium mb-3">
-                  Commerce Specialization
+                  CGPA: 6.94
                 </p>
                 <p className="text-muted-foreground mb-4">
-                  Poorna Prajna College Udupi
+                  Bhandarkars Arts and Science College
                 </p>
 
                 {/* Meta badges */}
                 <div className="flex flex-wrap gap-3">
                   <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-secondary/50 border border-border/50">
-                    <Award className="h-4 w-4 text-primary" />
-                    <span className="text-sm font-semibold text-foreground">CGPA: 6.84</span>
-                  </div>
-                  <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-secondary/50 border border-border/50">
                     <Calendar className="h-4 w-4 text-primary" />
-                    <span className="text-sm text-muted-foreground">Jun 2020 – Aug 2023</span>
+                    <span className="text-sm text-muted-foreground">Jun 2020 – Jul 2023</span>
                   </div>
                 </div>
               </div>
             </div>
           </motion.div>
-  
+
+          {/* Certifications Section */}
+          <div className="mt-24 text-center">
+            <h3 className="text-2xl font-bold mb-8">Certifications & Activities</h3>
+            <div className="flex flex-wrap justify-center gap-4">
+              {[
+                "Python Essentials – Cisco",
+                "Python for Data Science – IBM",
+                "Participant, Hackfest (SAP)"
+              ].map((cert, index) => (
+                <div key={index} className="flex items-center gap-2 px-6 py-3 rounded-full bg-secondary/30 border border-primary/20">
+                  <Award className="h-5 w-5 text-primary" />
+                  <span className="text-foreground font-medium">{cert}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

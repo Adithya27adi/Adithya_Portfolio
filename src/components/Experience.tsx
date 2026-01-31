@@ -4,30 +4,54 @@ import { Briefcase, Calendar, MapPin, CheckCircle2 } from "lucide-react";
 const Experience = () => {
   const experiences = [
     {
-      company: "Udaya Group of Industry",
-      role: "Marketing Intern (Finance Operations Support)",
-      duration: "Nov 2024 – Feb 2025",
-      location: "Manipal, Udupi",
+      company: "Vidya Shikshana",
+      role: "Software Developer",
+      duration: "Jan 2026 – Present",
+      location: "Nagarabhavi, Bengaluru",
       achievements: [
         {
-          text: "Streamlined Excel-based costing sheets, significantly reducing manual documentation errors",
-          metric: "Error Reduction",
+          text: "Designed a role-based backend model using Django, DRF, and MySQL, structuring 6 hierarchical levels (Domain → Phase → ... → Task).",
+          metric: "Role-Based Model",
         },
         {
-          text: "Assessed marketing spend and ROI data to improve budget control and reduce variance",
-          metric: "Budget Control",
+          text: "Scaled AI-driven curriculum creation by integrating Gemini API, coordinating 2,000+ content generation calls per domain.",
+          metric: "2k+ API Calls",
         },
         {
-          text: "Prepared and verified expense records monthly to support accurate posting in Tally ERP9",
-          metric: "50+ Records",
+          text: "Eliminated production instability by converting 30+ minute synchronous AI executions into background jobs using Celery + Redis.",
+          metric: "Zero Server Errors",
         },
         {
-          text: "Supported GST reconciliation by matching purchase invoices with GSTR-2A/2B data",
-          metric: "100+ Invoices",
+          text: "Implemented production LMS workflow supporting 100+ student enrollments and Razorpay-based transactions.",
+          metric: "100+ Students",
         },
         {
-          text: "Compiled Excel-based MIS reports for expense tracking, budget monitoring, and variance analysis",
-          metric: "MIS Reports",
+          text: "Established real-time classroom communication using WebSockets (Django Channels) for live MCQs and polls with sub-second latency.",
+          metric: "Real-time",
+        },
+      ],
+    },
+    {
+      company: "Ishani Solution",
+      role: "Software Developer (Contract / Project-Based)",
+      duration: "Jan 2025 – Dec 2025",
+      location: "Kundapur, Udupi",
+      achievements: [
+        {
+          text: "Created ZenDocs, a secure document management system using Django, DRF, and MySQL.",
+          metric: "Secure DMS",
+        },
+        {
+          text: "Lowered unauthorized document access by 90% through QR-based verification and unique Cloudinary URLs.",
+          metric: "90% Safer",
+        },
+        {
+          text: "Connected payments to secure access flows by integrating Razorpay for instant QR generation.",
+          metric: "Instant Access",
+        },
+        {
+          text: "Completed a full-stack e-commerce solution using Django REST APIs and React for a fashion jewellery client.",
+          metric: "E-commerce",
         },
       ],
     },
@@ -51,7 +75,7 @@ const Experience = () => {
         <div className="text-center mb-16">
           <h2 className="section-heading">Experience</h2>
           <p className="section-subheading max-w-2xl mx-auto">
-            Professional journey in finance and accounting operations
+            Professional journey in software development and engineering
           </p>
         </div>
 
@@ -112,7 +136,7 @@ const Experience = () => {
                       >
                         <CheckCircle2 className="h-5 w-5 text-primary/50 flex-shrink-0 mt-0.5 group-hover/item:text-primary transition-colors" />
                         <div className="flex-1">
-                          <p className="text-foreground/80 leading-relaxed">{achievement.text}</p>
+                          <p className="text-foreground/80 leading-relaxed text-sm md:text-base">{achievement.text}</p>
                           <span className="metric-badge mt-2">{achievement.metric}</span>
                         </div>
                       </motion.div>

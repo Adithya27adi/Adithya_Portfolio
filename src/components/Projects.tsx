@@ -1,37 +1,43 @@
 import { motion } from "framer-motion";
-import { ArrowUpRight, Users, TrendingDown, BarChart3 } from "lucide-react";
+import { ArrowUpRight, Shield, Zap, BookOpen, Github } from "lucide-react";
 
 const Projects = () => {
   const projects = [
     {
-      title: "Customer Engagement & Brand Loyalty Analysis",
-      description: "Analyzed survey data to identify retention-related insights using financial modeling",
-      icon: Users,
-      metrics: ["120+ Respondents", "Spending Patterns", "Retention Insights"],
+      title: "ZenDocs – Secure Document Management",
+      description: "Secure platform handling paid document access with QR verification and Cloudinary integration.",
+      icon: Shield,
+      metrics: ["100% Digital", "90% Safer Access", "Instant QR"],
       outcomes: [
-        "Modeled customer spending patterns in Excel to support data-backed retention and pricing insights",
+        "Implemented QR-based verification restricting access to authorized users only.",
+        "Integrated Razorpay for instant access upon payment confirmation.",
       ],
       color: "from-blue-500/20 to-cyan-500/10",
+      githubLink: "https://github.com/Adithya27adi",
     },
     {
-      title: "Financial Literacy Survey Analysis",
-      description: "Led team analysis improving data accuracy and reporting clarity significantly",
-      icon: BarChart3,
-      metrics: ["Team Lead", "40% Improvement", "120+ Records"],
+      title: "Unify – AI Curriculum Generator",
+      description: "Automated curriculum creation system utilizing Gemini API and async background processing.",
+      icon: Zap,
+      metrics: ["2k+ AI Gens", "6-Level Model", "Bg Processing"],
       outcomes: [
-        "Generated summarized financial awareness reports using Excel for youth survey data",
+        "Coordinated 2,000+ content generation calls per domain via Gemini API.",
+        "Implemented Celery + Redis to handle long-running AI tasks asynchronously.",
       ],
-      color: "from-primary/20 to-amber-500/10",
+      color: "from-purple-500/20 to-pink-500/10",
+      githubLink: "https://github.com/Adithya27adi",
     },
     {
-      title: "Corrugation Manufacturing Cost Optimization",
-      description: "Examined cost components across production stages to drive major cost reduction",
-      icon: TrendingDown,
-      metrics: ["25% Cost Reduction", "Variance Analysis", "Process Improvement"],
+      title: "Vidyashala – Internal LMS",
+      description: "Learning Management System supporting live batches, recorded content, and real-time interaction.",
+      icon: BookOpen,
+      metrics: ["100+ Students", "Real-time Polls", "<1s Latency"],
       outcomes: [
-        "Compared budgeted vs actual costs to identify variance drivers and recommend improvements",
+        "Built real-time classroom features (MCQs, Polls) using Django Channels (WebSockets).",
+        "Managed enrrollments and access control for live and recorded batches.",
       ],
       color: "from-emerald-500/20 to-green-500/10",
+      githubLink: "https://github.com/Adithya27adi",
     },
   ];
 
@@ -52,7 +58,7 @@ const Projects = () => {
         <div className="text-center mb-16">
           <h2 className="section-heading">Featured Projects</h2>
           <p className="section-subheading max-w-2xl mx-auto">
-            Impactful projects showcasing analytical and financial expertise
+            Impactful projects showcasing software development and system design expertise
           </p>
         </div>
 
@@ -72,7 +78,20 @@ const Projects = () => {
                   <div className={`p-3 rounded-xl bg-gradient-to-br ${project.color}`}>
                     <project.icon className="h-6 w-6 text-foreground" />
                   </div>
-                  <ArrowUpRight className="h-5 w-5 text-muted-foreground group-hover:text-primary group-hover:translate-x-1 group-hover:-translate-y-1 transition-all" />
+                  <div className="flex gap-2">
+                    {project.githubLink && (
+                      <a
+                        href={project.githubLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="p-2 rounded-full bg-secondary/50 hover:bg-primary/20 transition-colors"
+                        aria-label="View Code on GitHub"
+                      >
+                        <Github className="h-5 w-5 text-muted-foreground group-hover:text-primary transition-colors" />
+                      </a>
+                    )}
+                    <ArrowUpRight className="h-5 w-5 text-muted-foreground group-hover:text-primary group-hover:translate-x-1 group-hover:-translate-y-1 transition-all" />
+                  </div>
                 </div>
 
                 {/* Title & Description */}

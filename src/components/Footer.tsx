@@ -26,7 +26,7 @@ const Footer = () => {
             <span className="gold-text">Connect</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-md mx-auto">
-            Open to Accounts Executive and Finance Executive opportunities
+            Open to Software Developer opportunities
           </p>
         </motion.div>
 
@@ -38,8 +38,8 @@ const Footer = () => {
           className="flex flex-wrap justify-center gap-4 mb-12"
         >
           <a
-  href={`${import.meta.env.BASE_URL}Resume/Gayana_Poojary_Resume.pdf`}
-  download
+  href={`${import.meta.env.BASE_URL}Resume/Adithya_Kundar_Backend_Developer.pdf`}
+  download="Adithya_Kundar_Backend_Developer.pdf"
   target="_blank"
   rel="noopener noreferrer"
 >
@@ -49,8 +49,8 @@ const Footer = () => {
 </a>
 
            <a
-    href="mailto:gayanabpoojary@gmail.com?subject=Opportunity%20Discussion&body=Hi%20Gayana,%0D%0A%0D%0AI%20came%20across%20your%20profile%20and%20would%20like%20to%20connect.%0D%0A%0D%0ARegards,"
-    aria-label="Send email to Gayana Poojary"
+    href="mailto:adithyakundar30@gmail.com?subject=Opportunity%20Discussion&body=Hi%20Adithya,%0D%0A%0D%0AI%20came%20across%20your%20profile%20and%20would%20like%20to%20connect.%0D%0A%0D%0ARegards,"
+    aria-label="Send email to Adithya Kundar"
   >
     <Button
       variant="outline"
@@ -73,15 +73,15 @@ const Footer = () => {
         >
           <div className="flex items-center gap-2 hover:text-foreground transition-colors">
             <MapPin className="h-4 w-4 text-primary" />
-            <span>Bengaluru, India</span>
+            <span>Bengaluru, 560070</span>
           </div>
           <div className="flex items-center gap-2 hover:text-foreground transition-colors">
             <Phone className="h-4 w-4 text-primary" />
-            <span>+918147499741</span>
+            <span>+91 9886289293</span>
           </div>
           <div className="flex items-center gap-2 hover:text-foreground transition-colors">
             <Mail className="h-4 w-4 text-primary" />
-            <span>gayanabpoojary@gmail.com</span>
+            <span>adithyakundar30@gmail.com</span>
           </div>
         </motion.div>
 
@@ -94,16 +94,29 @@ const Footer = () => {
           className="flex justify-center gap-4 mb-12"
         >
           <a
-            href="https://www.linkedin.com/in/gayana-poojary-5112152b7?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            href="https://www.linkedin.com/in/adithya-kundar-412200242/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="p-3 rounded-full bg-secondary/50 border border-border/50 hover:border-primary/50 hover:bg-primary/10 transition-all duration-300"
+            aria-label="LinkedIn"
           >
             <Linkedin className="h-5 w-5 text-muted-foreground hover:text-primary" />
           </a>
           <a
-            href="mailto:gayanabpoojary@gmail.com"
+            href="mailto:adithyakundar30@gmail.com"
             className="p-3 rounded-full bg-secondary/50 border border-border/50 hover:border-primary/50 hover:bg-primary/10 transition-all duration-300"
+            aria-label="Email"
           >
             <Mail className="h-5 w-5 text-muted-foreground hover:text-primary" />
+          </a>
+          <a
+            href="https://github.com/Adithya27adi"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="p-3 rounded-full bg-secondary/50 border border-border/50 hover:border-primary/50 hover:bg-primary/10 transition-all duration-300"
+            aria-label="GitHub"
+          >
+            <Github className="h-5 w-5 text-muted-foreground hover:text-primary" />
           </a>
         </motion.div>
 
@@ -113,7 +126,7 @@ const Footer = () => {
         {/* Bottom */}
         <div className="flex flex-col md:flex-row items-center justify-center gap-4 text-sm text-muted-foreground
 ">
-          <p>© {currentYear} Gayana Poojary. All rights reserved.</p>
+          <p>© {currentYear} Adithya Kundar. All rights reserved.</p>
           {/* <p className="flex items-center gap-1">
             Built with <span className="text-primary">precision</span> and{" "}
             <span className="text-primary">purpose</span>

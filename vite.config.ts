@@ -4,7 +4,7 @@ import path from "path";
 import { componentTagger } from "lovable-tagger";
 
 export default defineConfig(({ mode }) => ({
-  base: "/Gayana_Portfolio/", // 👈 REQUIRED for GitHub Pages
+  base: mode === "development" ? "/" : "/Adithya_Portfolio/", // 👈 "/" for local dev, "/Adithya_Portfolio/" for GitHub Pages
 
   server: {
     host: "::",
